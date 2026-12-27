@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["allocations", "economics_by_ad", "creative_recommendations", "comparisons", "rationale", "used_evidence_sources"],
+  "additionalProperties": false,
+  "properties": {
+    "allocations": {"type": "array", "items": {"type": "object", "required": ["ad_variant_id", "scope_id", "allocation_usd"], "additionalProperties": false, "properties": {"ad_variant_id": {"type": "string"}, "scope_id": {"type": "string"}, "allocation_usd": {"type": "number"}}}},
+    "economics_by_ad": {"type": "array", "items": {"type": "object", "required": ["ad_variant_id", "scope_id", "contribution_per_outcome_usd", "incentive_cost_per_outcome_usd", "reservation_price_usd", "projected_outcomes", "net_value_usd"], "additionalProperties": false, "properties": {"ad_variant_id": {"type": "string"}, "scope_id": {"type": ["string", "null"]}, "contribution_per_outcome_usd": {"type": ["number", "null"]}, "incentive_cost_per_outcome_usd": {"type": ["number", "null"]}, "reservation_price_usd": {"type": ["number", "null"]}, "projected_outcomes": {"type": ["integer", "null"]}, "net_value_usd": {"type": ["number", "null"]}}}},
+    "creative_recommendations": {"type": "array", "items": {"type": "object", "required": ["ad_variant_id", "element", "reference", "proposed_change", "reason", "source_id"], "additionalProperties": false, "properties": {"ad_variant_id": {"type": ["string", "null"]}, "element": {"type": "string"}, "reference": {"type": ["string", "null"]}, "proposed_change": {"type": "string"}, "reason": {"type": ["string", "null"]}, "source_id": {"type": ["string", "null"]}}}},
+    "comparisons": {"type": "array", "items": {"type": "object", "required": ["status", "comparison_id", "arms", "varied", "held_fixed", "finding", "decision_rule", "estimated_cost_usd", "available_for_test_usd", "fits_budget", "fits_deadline"], "additionalProperties": false, "properties": {"status": {"type": "string"}, "comparison_id": {"type": ["string", "null"]}, "arms": {"type": "array", "items": {"type": "string"}}, "varied": {"type": "array", "items": {"type": "string"}}, "held_fixed": {"type": "array", "items": {"type": "string"}}, "finding": {"type": ["string", "null"]}, "decision_rule": {"type": ["string", "null"]}, "estimated_cost_usd": {"type": ["number", "null"]}, "available_for_test_usd": {"type": ["number", "null"]}, "fits_budget": {"type": ["boolean", "null"]}, "fits_deadline": {"type": ["boolean", "null"]}}}},
+    "rationale": {"type": "string"},
+    "used_evidence_sources": {"type": "array", "items": {"type": "string"}}
+  }
+}

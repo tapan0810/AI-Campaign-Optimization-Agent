@@ -1,0 +1,2 @@
+case_id,allocations_json,unallocated_budget_usd,decision_metrics_json,creative_recommendations_json,comparisons_json,evidence_refs_json,rationale
+sample_case,[],"0.00","[]","[]","[]","[{""source_id"":""request:sample"",""detail"":""Sanitized illustrative request record.""},{""source_id"":""report:sample"",""detail"":""Sanitized illustrative evidence reference.""}]","Illustrative sanitized row only; no dataset-backed recommendation is represented."
